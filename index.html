@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunflower Studio — Desktop Video Production &amp; TikTok Publishing</title>
+  <meta name="description" content="Sunflower Studio is a local desktop studio for creators to produce 2D animated videos, manage captions, and publish directly to TikTok.">
+  <link rel="icon" href="./favicon.ico">
+  <style>
+    :root {
+      --bg: #fffaf2;
+      --surface: #ffffff;
+      --ink: #1f2230;
+      --muted: #5a6075;
+      --line: #eadfcd;
+      --accent: #d97706;
+      --accent-soft: #fef3c7;
+      --shadow: 0 10px 30px rgba(31, 34, 48, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131520;
+        --surface: #1b1f2e;
+        --ink: #eef0f7;
+        --muted: #a2a8bf;
+        --line: #2d3248;
+        --accent: #fbbf24;
+        --accent-soft: rgba(251, 191, 36, 0.14);
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header — always visible, no hidden menu */
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding: 14px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--ink);
+    }
+    .brand:hover { text-decoration: none; }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      display: block;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a { color: var(--ink); }
+    nav a:hover { color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 44px;
+      text-align: center;
+    }
+    .hero-logo {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 2.8rem);
+      line-height: 1.18;
+      margin: 0 0 14px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      max-width: 640px;
+      margin: 0 auto 26px;
+      font-size: 1.08rem;
+      color: var(--muted);
+    }
+    .hero-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn.primary { color: #131520; }
+    }
+    .btn:hover { text-decoration: none; opacity: 0.92; }
+
+    /* Sections */
+    section { padding: 28px 0; }
+    h2 { font-size: 1.4rem; margin: 0 0 16px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    code {
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .foot-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .foot-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a class="brand" href="./">
+        <img src="./logo.png" alt="Sunflower Studio logo">
+        <span>Sunflower Studio</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#tiktok-integration">TikTok Integration</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <img class="hero-logo" src="./logo.png" alt="Sunflower Studio icon">
+      <div><span class="badge">Desktop Creator Studio · Local-First</span></div>
+      <h1>Sunflower Studio</h1>
+      <p class="lead">
+        Desktop studio for creators to produce 2D animated videos, manage captions and subtitles, and publish
+        directly to TikTok from their personal computer.
+      </p>
+      <div class="hero-links">
+        <a class="btn primary" href="#tiktok-integration">How It Works</a>
+        <a class="btn" href="./terms.html">Terms of Service</a>
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Core Capabilities</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>2D Animated Video Production</h3>
+          <p>
+            Create vertical 9:16 educational and storytelling videos with synchronized voice-over, animated
+            characters, and word-level captions.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Creator Publishing Workflow</h3>
+          <p>
+            Configure video titles, captions, privacy levels (Public, Followers, Friends, or Only Me), and
+            interaction controls (comment, duet, stitch) before posting.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Local-First Privacy</h3>
+          <p>
+            Sunflower Studio runs directly on the creator's desktop computer. Video assets and OAuth tokens stay
+            on the user's device and are never sold or shared.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tiktok-integration">
+      <h2>Official TikTok API Integration</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Login Kit (<code>user.info.basic</code>)</h3>
+          <p>
+            Creators securely connect their TikTok accounts via OAuth 2.0 to display their channel name and avatar
+            inside the Sunflower Studio dashboard.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Content Posting API (<code>video.upload</code>, <code>video.publish</code>)</h3>
+          <p>
+            Upload rendered MP4 videos directly from Sunflower Studio to the creator's TikTok profile using Direct
+            Post with creator-chosen privacy and interaction settings.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Performance Analytics (<code>video.list</code>)</h3>
+          <p>
+            Fetch basic view, like, and comment counts for videos published through Sunflower Studio so creators
+            can track channel performance in one place.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <div>© 2026 <strong>Sunflower Studio</strong>. Independent desktop creator tool.</div>
+      <div class="foot-links">
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:vunhatminh623@gmail.com">Contact Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – Sunflower Studio</title>
+  <link rel="icon" href="./favicon.ico">
+  <style>
+    :root {
+      --bg: #fffaf2;
+      --card: #ffffff;
+      --ink: #1f2230;
+      --muted: #5a6075;
+      --line: #eadfcd;
+      --accent: #d97706;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131520;
+        --card: #1b1f2e;
+        --ink: #eef0f7;
+        --muted: #a2a8bf;
+        --line: #2d3248;
+        --accent: #fbbf24;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 780px; margin: 0 auto; padding: 36px 16px 56px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 32px 28px; }
+    h1 { font-size: 1.75rem; margin: 0 0 6px; }
+    h2 { font-size: 1.15rem; margin: 26px 0 8px; }
+    p, li { margin: 8px 0; }
+    ul { padding-left: 22px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+    .nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.94rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>Privacy Policy – Sunflower Studio</h1>
+      <p class="meta">Effective Date: December 26, 2026 · Application: Sunflower Studio (Desktop Application)</p>
+
+      <p>
+        This Privacy Policy explains how <strong>Sunflower Studio</strong> collects, uses, stores, and deletes
+        information when you connect your TikTok account and use our desktop video production and publishing tool.
+      </p>
+
+      <h2>1. Information We Access via TikTok APIs</h2>
+      <p>When you authorize Sunflower Studio with your TikTok account via OAuth 2.0, we only request the permissions you explicitly approve:</p>
+      <ul>
+        <li>
+          <strong>Basic Profile Information (<code>user.info.basic</code>):</strong>
+          Your TikTok <code>open_id</code>, display name, and profile avatar URL, used solely to identify and
+          display your connected channel inside Sunflower Studio.
+        </li>
+        <li>
+          <strong>Content Posting (<code>video.upload</code>, <code>video.publish</code>):</strong>
+          Used solely to query your creator publishing settings (allowed privacy options, maximum video duration,
+          and duet/comment/stitch flags), upload video files you choose, and publish them to your TikTok account
+          at your direction.
+        </li>
+        <li>
+          <strong>Video Performance Metrics (<code>video.list</code>):</strong>
+          Used solely to retrieve basic public statistics (view count, like count, and comment count) for videos
+          you published through Sunflower Studio and display them in your local analytics dashboard.
+        </li>
+      </ul>
+
+      <h2>2. How Data Is Stored and Protected</h2>
+      <ul>
+        <li>
+          <strong>Local-First Architecture:</strong> Sunflower Studio runs locally on your personal computer. Your
+          TikTok OAuth access tokens, refresh tokens, account metadata, and video files are stored locally on your
+          device and are not uploaded to any central Sunflower Studio server.
+        </li>
+        <li>
+          <strong>No Sale or Third-Party Sharing:</strong> We do not sell, rent, trade, or share your TikTok data
+          or personal information with any third party, advertisers, or data brokers. Data is transmitted directly
+          between your local Sunflower Studio instance and TikTok's official HTTPS API endpoints.
+        </li>
+        <li>
+          <strong>No Tracking Cookies or Ads:</strong> Sunflower Studio does not serve advertisements and does not
+          use third-party tracking cookies.
+        </li>
+      </ul>
+
+      <h2>3. Data Retention and Deletion</h2>
+      <p>You have full control over your data at all times:</p>
+      <ul>
+        <li>
+          <strong>Disconnect inside Sunflower Studio:</strong> Clicking <em>Disconnect</em> on your TikTok channel
+          in the Accounts page immediately deletes the stored account record and OAuth tokens from your local
+          device.
+        </li>
+        <li>
+          <strong>Revoke in TikTok:</strong> You can also revoke Sunflower Studio's access directly in the TikTok
+          mobile app under <em>Profile → Menu → Settings and privacy → Security and permissions → Manage app permissions</em>.
+        </li>
+        <li>
+          <strong>Direct Deletion Request:</strong> Because all credentials and media remain on your local machine,
+          uninstalling the app or deleting its local <code>data/publish/</code> folder permanently removes all
+          stored data. If you need assistance, contact us at
+          <a href="mailto:vunhatminh623@gmail.com">vunhatminh623@gmail.com</a>.
+        </li>
+      </ul>
+
+      <h2>4. Third-Party Privacy Policies</h2>
+      <p>
+        When you interact with TikTok through Sunflower Studio, TikTok's own
+        <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        also applies to data processed by TikTok.
+      </p>
+
+      <h2>5. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be published on this page with an
+        updated effective date.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy inquiries or data deletion questions, please email
+        <a href="mailto:vunhatminh623@gmail.com">vunhatminh623@gmail.com</a>.
+      </p>
+
+      <hr>
+
+      <div class="nav">
+        <a href="./">← Sunflower Studio Home</a>
+        <a href="./terms.html">Terms of Service</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
